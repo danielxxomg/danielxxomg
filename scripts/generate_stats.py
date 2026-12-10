@@ -1,163 +1,230 @@
-import os
-import sys
-import json
-import urllib.request
-import subprocess
+"""Generate Dark and Light GitHub Telemetry and Top Languages SVGs via GitHub GraphQL."""
 
-def get_token():
+from __future__ import annotations
+
+import json
+import os
+import subprocess
+import sys
+import urllib.request
+
+from svg_utils import (
+    THEMES,
+    chamfer_path,
+    chamfer_points,
+    corner_brackets,
+    escape_xml,
+    render_text_path,
+)
+
+ASSETS_DIR = os.path.join(os.path.dirname(__file__), "..", "assets")
+EXCLUDED_LANGS = {"HTML", "CSS", "SCSS", "Less", "Markdown", "Jupyter Notebook"}
+LIGHT_COLOR_MAP = {
+    "#f1e05a": "#c9a800",  # Accessible JavaScript amber against light track
+}
+
+
+def get_token() -> str | None:
+    """Resolve GitHub token from environment or local gh CLI."""
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
         try:
             token = subprocess.check_output(["gh", "auth", "token"]).decode("utf-8").strip()
         except Exception:
-            pass
+            return None
     return token
 
-def fetch_graphql(token, query):
+
+def fetch_graphql(token: str, query: str) -> dict:
+    """Execute a GraphQL query against GitHub's API."""
     req = urllib.request.Request(
         "https://api.github.com/graphql",
         data=json.dumps({"query": query}).encode("utf-8"),
         headers={
             "Authorization": f"Bearer {token}",
             "User-Agent": "danielxxomg-stats-generator",
-            "Content-Type": "application/json"
-        }
+            "Content-Type": "application/json",
+        },
     )
     with urllib.request.urlopen(req) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
-def generate_stats_svg(data, output_path):
+
+def compute_calendar_metrics(calendar: dict) -> tuple[int, int, list[int]]:
+    """Compute active days, longest streak, and weekly totals from contributionCalendar."""
+    weeks = calendar.get("weeks", [])
+    days = [day for week in weeks for day in week.get("contributionDays", [])]
+
+    active_days = sum(1 for day in days if day.get("contributionCount", 0) > 0)
+    longest = 0
+    current = 0
+    for day in days:
+        if day.get("contributionCount", 0) > 0:
+            current += 1
+            if current > longest:
+                longest = current
+        else:
+            current = 0
+
+    weekly_totals = [
+        sum(day.get("contributionCount", 0) for day in week.get("contributionDays", []))
+        for week in weeks[-52:]
+    ]
+    return active_days, longest, weekly_totals
+
+
+def generate_stats_svg(data: dict, theme_name: str, output_path: str) -> None:
+    """Render Dark or Light GitHub Telemetry SVG with legible mobile scale and no one-sided bars."""
+    t = THEMES[theme_name]
     user = data["data"]["user"]
-    commits = user["contributionsCollection"]["totalCommitContributions"]
-    restricted = user["contributionsCollection"]["restrictedContributionsCount"]
-    total_commits = commits + restricted
+    contrib = user["contributionsCollection"]
+    total_commits = contrib["totalCommitContributions"] + contrib["restrictedContributionsCount"]
     prs = user["pullRequests"]["totalCount"]
-    issues = user["issues"]["totalCount"]
     contributed = user["repositoriesContributedTo"]["totalCount"]
-    
-    # Calculate stars across repositories
-    stars = sum(repo["stargazerCount"] for repo in user["repositories"]["nodes"])
+    active_days, longest_streak, weekly_totals = compute_calendar_metrics(contrib["contributionCalendar"])
 
-    svg = f"""<svg width="450" height="200" viewBox="0 0 450 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <style>
-    .header {{ font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #FFA500; }}
-    .stat-label {{ font: 400 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #94a3b8; }}
-    .stat-value {{ font: 700 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f8fafc; }}
-    .icon {{ fill: #ff6b6b; }}
-    .border {{ stroke: #334155; stroke-width: 1px; }}
-    .bg {{ fill: #0f172a; }}
-    .badge {{ font: 600 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #34d399; }}
-  </style>
-  <rect class="bg border" width="448" height="198" x="1" y="1" rx="10" />
-  
-  <!-- Header -->
-  <text x="25" y="38" class="header">GitHub Overview</text>
-  <rect x="345" y="22" width="80" height="22" rx="11" fill="#1e293b" stroke="#334155" />
-  <circle cx="357" cy="33" r="4" fill="#34d399" />
-  <text x="367" y="37" class="badge">ACTIVE</text>
+    w, h = 828, 460
+    hdr_txt, _ = render_text_path("GITHUB TELEMETRY // 365D", "BigShoulders-800.ttf", 38, 66, 58, t["ink"], tracking_em=0.02)
+    badge_txt, bw = render_text_path("ACTIVE", "ShareTechMono-Regular.ttf", 26, w - 48, 54, "#01f76d", align="right")
+    badge_box = chamfer_path(w - 48 - bw - 48, 25, bw + 66, 42, 9)
 
-  <!-- Items -->
-  <g transform="translate(25, 65)">
-    <!-- Total Commits -->
-    <g transform="translate(0, 0)">
-      <path class="icon" d="M10.5 0a5 5 0 0 0-4.9 4H1a1 1 0 0 0 0 2h4.6a5 5 0 0 0 9.8 0H20a1 1 0 1 0 0-2h-4.6A5 5 0 0 0 10.5 0zm0 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" transform="scale(0.8)"/>
-      <text x="24" y="12" class="stat-label">Total Commits (Year):</text>
-      <text x="220" y="12" class="stat-value">{total_commits:,}</text>
-    </g>
+    commits_val, _ = render_text_path(f"{total_commits:,}", "BigShoulders-800.ttf", 82, 46, 174, t["ink"])
+    commits_lbl, _ = render_text_path("COMMITS (YEAR)", "ShareTechMono-Regular.ttf", 26, 46, 210, t["muted"])
 
-    <!-- Pull Requests -->
-    <g transform="translate(0, 28)">
-      <path class="icon" d="M7 1a3 3 0 0 0-3 3c0 1.3.8 2.4 2 2.8v4.4c-1.2.4-2 1.5-2 2.8a3 3 0 0 0 6 0c0-1.3-.8-2.4-2-2.8V6.8c.6-.2 1.2-.6 1.6-1.1L12 8.1V11c-.6.3-1 .9-1 1.7a2 2 0 1 0 4 0c0-.8-.4-1.4-1-1.7V7.5L11.5 5c.3-.5.5-1.2.5-2a3 3 0 0 0-3-3H7z" transform="scale(0.8)"/>
-      <text x="24" y="12" class="stat-label">Pull Requests:</text>
-      <text x="220" y="12" class="stat-value">{prs:,}</text>
-    </g>
+    prs_val, _ = render_text_path(f"{prs:,}", "BigShoulders-800.ttf", 82, 298, 174, t["pink_ink"])
+    prs_lbl, _ = render_text_path("PULL REQUESTS", "ShareTechMono-Regular.ttf", 26, 298, 210, t["muted"])
 
-    <!-- Issues -->
-    <g transform="translate(0, 56)">
-      <path class="icon" d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zm0 12a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm1-5.5a1 1 0 1 1-2 0v-3a1 1 0 1 1 2 0v3z" transform="scale(0.8)"/>
-      <text x="24" y="12" class="stat-label">Issues Opened:</text>
-      <text x="220" y="12" class="stat-value">{issues:,}</text>
-    </g>
+    repos_val, _ = render_text_path(f"{contributed:,}", "BigShoulders-800.ttf", 54, 532, 146, t["green_ink"])
+    repos_lbl, _ = render_text_path("CONTRIBUTED REPOS", "ShareTechMono-Regular.ttf", 26, 532, 178, t["muted"])
 
-    <!-- Contributed To -->
-    <g transform="translate(0, 84)">
-      <path class="icon" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5v-9zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8V1.5z" transform="scale(0.8)"/>
-      <text x="24" y="12" class="stat-label">Contributed Repositories:</text>
-      <text x="220" y="12" class="stat-value">{contributed:,}</text>
-    </g>
+    streak_val, _ = render_text_path(f"{longest_streak}D / {active_days}D", "BigShoulders-800.ttf", 46, 532, 232, t["ink"])
+    streak_lbl, _ = render_text_path("PEAK / ACTIVE DAYS", "ShareTechMono-Regular.ttf", 26, 532, 262, t["muted"])
 
-    <!-- Total Stars -->
-    <g transform="translate(0, 112)">
-      <path class="icon" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25z" transform="scale(0.8)"/>
-      <text x="24" y="12" class="stat-label">Total Stars Earned:</text>
-      <text x="220" y="12" class="stat-value">{stars:,}</text>
-    </g>
-  </g>
+    cadence_lbl, _ = render_text_path("52-WEEK CADENCE", "ShareTechMono-Regular.ttf", 26, 46, 314, t["muted"])
+    max_wk = max(weekly_totals) if weekly_totals else 1
+    max_wk = max(max_wk, 1)
+    bars_svg: list[str] = []
+    chart_x, chart_y, chart_w, chart_h = 46.0, 330.0, 736.0, 88.0
+    slot_w = chart_w / max(len(weekly_totals), 1)
+    bar_w = max(6.0, slot_w - 4.0)
+
+    for idx, count in enumerate(weekly_totals):
+        bx = chart_x + idx * slot_w
+        ratio = count / max_wk
+        bh = max(4.0, ratio * chart_h)
+        by = chart_y + chart_h - bh
+        if count == 0:
+            bar_color = t["bg_track"]
+        elif ratio >= 0.65:
+            bar_color = t["green"]
+        elif ratio >= 0.30:
+            bar_color = t["pink"]
+        else:
+            bar_color = t["border_strong"] if theme_name == "dark" else t["muted"]
+        bars_svg.append(f'<rect x="{bx:.1f}" y="{by:.1f}" width="{bar_w:.1f}" height="{bh:.1f}" fill="{bar_color}" />')
+
+    svg = f"""<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Telemetry: {total_commits:,} commits, {prs:,} pull requests, {contributed:,} contributed repositories">
+  <polygon points="{chamfer_points(2, 2, w - 4, h - 4, 22)}" fill="{t['bg_plate']}" stroke="{t['border']}" stroke-width="2" />
+  <polygon points="44,44 52,36 60,44 52,52" fill="{t['pink']}" />
+  {corner_brackets(16, 16, w - 32, h - 32, t['green'], t['pink'], arm=14, stroke=2)}
+  {hdr_txt}
+  <line x1="46" y1="80" x2="{w - 46}" y2="80" stroke="{t['border']}" stroke-width="2" />
+
+  <path d="{badge_box}" fill="#0b0914" />
+  <circle cx="{w - 48 - bw - 28:.1f}" cy="46" r="5" fill="#01f76d" />
+  {badge_txt}
+
+  {commits_val}
+  {commits_lbl}
+  <line x1="274" y1="104" x2="274" y2="262" stroke="{t['border']}" stroke-width="1.5" />
+  {prs_val}
+  {prs_lbl}
+  <line x1="508" y1="104" x2="508" y2="262" stroke="{t['border']}" stroke-width="1.5" />
+  {repos_val}
+  {repos_lbl}
+  {streak_val}
+  {streak_lbl}
+
+  <line x1="46" y1="280" x2="{w - 46}" y2="280" stroke="{t['border']}" stroke-width="1.5" />
+  {cadence_lbl}
+  {"".join(bars_svg)}
 </svg>"""
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(svg)
     print(f"Generated {output_path}")
 
-def generate_languages_svg(data, output_path):
+
+def generate_languages_svg(data: dict, theme_name: str, output_path: str) -> None:
+    """Render Dark or Light Top Languages SVG with legible labels and accessible bar contrast."""
+    t = THEMES[theme_name]
     user = data["data"]["user"]
-    lang_totals = {}
-    lang_colors = {}
-    
-    EXCLUDED_LANGS = {"HTML", "CSS", "SCSS", "Less", "Markdown", "Jupyter Notebook"}
-    
+    lang_totals: dict[str, int] = {}
+    lang_colors: dict[str, str] = {}
+
     for repo in user["repositories"]["nodes"]:
         for edge in repo["languages"]["edges"]:
             name = edge["node"]["name"]
             if name in EXCLUDED_LANGS:
                 continue
-            color = edge["node"]["color"] or "#64748b"
-            size = edge["size"]
-            lang_totals[name] = lang_totals.get(name, 0) + size
+            color = edge["node"]["color"] or t["cyan"]
+            lang_totals[name] = lang_totals.get(name, 0) + edge["size"]
             lang_colors[name] = color
 
     total_bytes = sum(lang_totals.values())
-    sorted_langs = sorted(lang_totals.items(), key=lambda x: x[1], reverse=True)[:5]
+    sorted_langs = sorted(lang_totals.items(), key=lambda item: item[1], reverse=True)[:5]
 
-    items_svg = []
-    y_offset = 65
-    for name, size in sorted_langs:
-        pct = (size / total_bytes) * 100 if total_bytes > 0 else 0
-        color = lang_colors.get(name, "#38bdf8")
-        bar_width = int((pct / 100) * 180)
-        items_svg.append(f"""
-    <g transform="translate(0, {y_offset - 65})">
-      <circle cx="6" cy="7" r="5" fill="{color}" />
-      <text x="20" y="11" class="lang-name">{name}</text>
-      <rect x="180" y="4" width="180" height="8" rx="4" fill="#1e293b" />
-      <rect x="180" y="4" width="{max(bar_width, 6)}" height="8" rx="4" fill="{color}" />
-      <text x="375" y="11" class="lang-pct">{pct:.1f}%</text>
-    </g>""")
-        y_offset += 26
+    w, h = 828, 460
+    hdr_txt, _ = render_text_path("TOP LANGUAGES // OWNED REPOS", "BigShoulders-800.ttf", 38, 66, 58, t["ink"], tracking_em=0.02)
+    scope_txt, _ = render_text_path("NON-FORK", "ShareTechMono-Regular.ttf", 26, w - 46, 54, t["green_ink"], align="right")
 
-    svg = f"""<svg width="450" height="200" viewBox="0 0 450 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <style>
-    .header {{ font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #FFA500; }}
-    .lang-name {{ font: 500 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f8fafc; }}
-    .lang-pct {{ font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #94a3b8; }}
-    .border {{ stroke: #334155; stroke-width: 1px; }}
-    .bg {{ fill: #0f172a; }}
-  </style>
-  <rect class="bg border" width="448" height="198" x="1" y="1" rx="10" />
-  <text x="25" y="38" class="header">Top Languages</text>
-  <g transform="translate(25, 65)">
-    {"".join(items_svg)}
-  </g>
+    rows_svg: list[str] = []
+    start_y = 114
+    row_step = 64
+    bar_x = 278
+    bar_max_w = 396
+
+    for idx, (name, size) in enumerate(sorted_langs):
+        ry = start_y + idx * row_step
+        pct = (size / total_bytes) * 100 if total_bytes > 0 else 0.0
+        raw_color = lang_colors.get(name, t["cyan"]).lower()
+        color = LIGHT_COLOR_MAP.get(raw_color, raw_color) if theme_name == "light" else raw_color
+        fill_w = max(16.0, (pct / 100.0) * bar_max_w)
+
+        name_svg, _ = render_text_path(name.upper(), "PublicSans-Bold.ttf", 26, 78, ry + 20, t["ink"])
+        pct_svg, _ = render_text_path(f"{pct:.1f}%", "ShareTechMono-Regular.ttf", 26, w - 46, ry + 20, t["ink"], align="right")
+
+        track_poly = chamfer_points(bar_x, ry, bar_max_w, 24, 6)
+        fill_poly = chamfer_points(bar_x, ry, fill_w, 24, 6)
+        bar_stroke = f' stroke="{t["border_strong"]}" stroke-width="1.2"' if theme_name == "light" else ""
+
+        rows_svg.append(
+            f'<rect x="46" y="{ry + 3}" width="18" height="18" fill="{color}" stroke="{t["border_strong"]}" stroke-width="1.2" />'
+            f"{name_svg}"
+            f'<polygon points="{track_poly}" fill="{t["bg_track"]}" />'
+            f'<polygon points="{fill_poly}" fill="{color}"{bar_stroke} />'
+            f"{pct_svg}"
+        )
+
+    svg = f"""<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top Languages: {escape_xml(', '.join(f'{n} {(s/total_bytes)*100:.1f}%' for n, s in sorted_langs))}">
+  <polygon points="{chamfer_points(2, 2, w - 4, h - 4, 22)}" fill="{t['bg_plate']}" stroke="{t['border']}" stroke-width="2" />
+  <polygon points="44,44 52,36 60,44 52,52" fill="{t['green']}" />
+  {corner_brackets(16, 16, w - 32, h - 32, t['pink'], t['green'], arm=14, stroke=2)}
+  {hdr_txt}
+  {scope_txt}
+  <line x1="46" y1="80" x2="{w - 46}" y2="80" stroke="{t['border']}" stroke-width="2" />
+  {"".join(rows_svg)}
 </svg>"""
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(svg)
     print(f"Generated {output_path}")
 
-def main():
+
+def main() -> None:
     token = get_token()
     if not token:
         print("Error: No GITHUB_TOKEN or gh CLI token available.", file=sys.stderr)
         sys.exit(1)
-        
+
     query = """
     query {
       user(login: "danielxxomg") {
@@ -165,6 +232,15 @@ def main():
         contributionsCollection {
           totalCommitContributions
           restrictedContributionsCount
+          contributionCalendar {
+            totalContributions
+            weeks {
+              contributionDays {
+                date
+                contributionCount
+              }
+            }
+          }
         }
         repositoriesContributedTo(first: 1, contributionTypes: [COMMIT, ISSUE, PULL_REQUEST, REPOSITORY]) {
           totalCount
@@ -172,14 +248,10 @@ def main():
         pullRequests(first: 1) {
           totalCount
         }
-        issues(first: 1) {
-          totalCount
-        }
         repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
           totalCount
           nodes {
             name
-            stargazerCount
             languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
               edges {
                 size
@@ -195,10 +267,11 @@ def main():
     }
     """
     data = fetch_graphql(token, query)
-    output_dir = os.path.join(os.path.dirname(__file__), "..", "assets")
-    os.makedirs(output_dir, exist_ok=True)
-    generate_stats_svg(data, os.path.join(output_dir, "github-stats.svg"))
-    generate_languages_svg(data, os.path.join(output_dir, "top-langs.svg"))
+    os.makedirs(ASSETS_DIR, exist_ok=True)
+    for theme in ("dark", "light"):
+        generate_stats_svg(data, theme, os.path.join(ASSETS_DIR, f"github-stats-{theme}.svg"))
+        generate_languages_svg(data, theme, os.path.join(ASSETS_DIR, f"top-langs-{theme}.svg"))
+
 
 if __name__ == "__main__":
     main()
