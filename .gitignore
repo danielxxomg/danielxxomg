@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/build/
+.impeccable/reference/
+.impeccable/config.local.json
