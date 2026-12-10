@@ -1,160 +1,93 @@
-<div align="center">
+<h1 align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/capri-stage-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/capri-stage-light.webp"><img src="./assets/capri-stage-dark.webp" width="354" alt="Animated Capri stage — Daniel Bello in Colombia, UNIMINUTO, CachyOS and Hyprland"></picture>
+  <a href="https://danielbello.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg"><img src="./assets/hero-dark.svg" width="474" alt="Daniel Bello (@danielxxomg) — Full-Stack Software Engineer and Systems Builder, open to roles"></picture></a><br><br>
+  <a href="https://danielbello.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg"><img src="./assets/btn-portfolio-dark.svg" height="38" alt="Visit Portfolio at danielbello.app"></picture></a>
+  <a href="mailto:danielbello.dev@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg"><img src="./assets/btn-email-dark.svg" height="38" alt="Email danielbello.dev@gmail.com"></picture></a>
+  <a href="https://www.linkedin.com/in/daniel-sebastian-bello-188990129/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg"><img src="./assets/btn-linkedin-dark.svg" height="38" alt="LinkedIn Profile"></picture></a>
+  <a href="https://www.instagram.com/daniel_bello_2/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-instagram-light.svg"><img src="./assets/btn-instagram-dark.svg" height="38" alt="Instagram @daniel_bello_2"></picture></a>
+</h1>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:334155&height=180&section=header&text=danielxxomg&fontSize=70&fontColor=FFA500&fontAlignY=38&desc=Full-Stack%20Builder%20%7C%20Colombia%20%F0%9F%87%A8%F0%9F%87%B4&descAlignY=60&descSize=15&descColor=94a3b8&animation=fadeIn&fontFamily=Orbitron" />
+<h2>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-flagship-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/sec-flagship-light.svg"><img src="./assets/sec-flagship-dark.svg" width="100%" alt="Featured Production Systems"></picture>
+</h2>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=4000&pause=2000&color=FFA500&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=70&lines=TypeScript+%7C+Next.js+%7C+Vue%2FNuxt+%7C+Rust+%7C+IoT;Building+resilient+consent+platforms+%26+offline-first+IoT+systems)](https://github.com/danielxxomg)
+<h3>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-jumping-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-jumping-light.svg"><img src="./assets/proj-jumping-dark.svg" width="100%" alt="Jumping Park — Digital Consent Platform for Commercial Kiosks"></picture>
+</h3>
 
-![](https://img.shields.io/badge/Vue.js-42b883?style=for-the-badge&labelColor=0f172a)
-![](https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&labelColor=0f172a)
-![](https://img.shields.io/badge/Next.js-ffffff?style=for-the-badge&labelColor=0f172a)
-![](https://komarev.com/ghpvc/?username=danielxxomg&color=FFA500&style=for-the-badge&label=Visitors&labelColor=0f172a)
+- **Problem:** High-throughput visitor intake in noisy venue conditions requiring legal signature capture, parental/minor workflows, and zero-cost server overhead.
+- **Architecture:** Kiosk-first flow, OTP email validation, atomic counters, offline-safe local queue & reconciliation ledger, and RBAC admin panel under Firebase free-tier limits.
 
-</div>
+<p>
+  <a href="https://www.jumpingpark.lat/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-live-light.svg"><img src="./assets/pill-live-dark.svg" height="27" alt="Jumping Park Live App"></picture></a>
+  <a href="https://github.com/danielxxomg/jumping_park_app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-repo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-repo-light.svg"><img src="./assets/pill-repo-dark.svg" height="27" alt="Jumping Park Source Repo"></picture></a>
+  <a href="https://github.com/danielxxomg/jumping_park_app/blob/main/docs/portfolio/CASE_STUDY.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-casestudy-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-casestudy-light.svg"><img src="./assets/pill-casestudy-dark.svg" height="27" alt="Jumping Park Case Study"></picture></a>
+</p>
 
----
+<h3>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-lotevivo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-lotevivo-light.svg"><img src="./assets/proj-lotevivo-dark.svg" width="100%" alt="LoteVivo (Riego Inteligente) — Offline-First Smart Irrigation PWA and IoT Telemetry"></picture>
+</h3>
 
-```bash
-$ cat /etc/about.conf
-╔══════════════════════════════════════════════════════════════╗
-║  Name       : Daniel Bello                                   ║
-║  Handle     : danielxxomg                                    ║
-║  Role       : Full-Stack Developer & Systems Builder         ║
-║  Location   : 🇨🇴 Colombia                                   ║
-║  University : UNIMINUTO — Software Development               ║
-║  Focus      : Full-Stack · Offline-First IoT · Performance   ║
-║  OS         : CachyOS (Arch Linux + Hyprland)                ║
-╚══════════════════════════════════════════════════════════════╝
-```
+- **Problem:** Real-time moisture monitoring and automated electrovalve irrigation control in rural zones with intermittent connectivity.
+- **Architecture:** Offline-first PWA with Firestore persistence + IndexedDB local buffer, Arduino/IoT sensor telemetry bridge, role-based access, and push alerts (`UNIMINUTO` degree project).
 
----
+<p>
+  <a href="https://uniminuto-riego-pwa.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-live-light.svg"><img src="./assets/pill-live-dark.svg" height="27" alt="LoteVivo Live App"></picture></a>
+  <a href="https://github.com/danielxxomg/uniminuto-riego-pwa"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-repo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-repo-light.svg"><img src="./assets/pill-repo-dark.svg" height="27" alt="LoteVivo Source Repo"></picture></a>
+  <a href="https://github.com/danielxxomg/uniminuto-riego-pwa/blob/master/packages/arduino/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-hardware-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-hardware-light.svg"><img src="./assets/pill-hardware-dark.svg" height="27" alt="LoteVivo Hardware Docs"></picture></a>
+</p>
 
-## Featured Engineering & Production Systems
+<h3>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-nebulosa-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/proj-nebulosa-light.svg"><img src="./assets/proj-nebulosa-dark.svg" width="100%" alt="NebulosaBot — Cosmic-Tech Multi-Server Discord Platform in Rust"></picture>
+</h3>
 
-<table>
-<tr>
-<td width="33%" valign="top">
+- **Problem:** High-concurrency multi-guild moderation, ticketing, economy, and localized card rendering on low-RAM containers without event-loop stalls.
+- **Architecture:** Strict Hexagonal workspace (`Rust` 2024, `#![forbid(unsafe_code)]`), `Twilight 0.18` Components V2, `Takumi` animated WebP cards, local `Turso` primary + atomic `sync_outbox` draining to `Supabase`, and 4-locale `Fluent` i18n.
 
-### 🎢 Jumping Park
+<p>
+  <a href="https://github.com/danielxxomg/NebulosaBot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-repo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-repo-light.svg"><img src="./assets/pill-repo-dark.svg" height="27" alt="NebulosaBot Source Repo"></picture></a>
+  <a href="https://github.com/danielxxomg/NebulosaBot/tree/main/docs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-docs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-docs-light.svg"><img src="./assets/pill-docs-dark.svg" height="27" alt="NebulosaBot Architecture Docs"></picture></a>
+</p>
 
-> **Digital Consent Platform for Commercial Kiosks**
+<h2>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-tooling-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/sec-tooling-light.svg"><img src="./assets/sec-tooling-dark.svg" width="100%" alt="Systems, CLI and Agentic Tooling"></picture>
+</h2>
 
-- **Problem:** High-throughput visitor onboarding in noisy venue conditions requiring legal validation.
-- **Architecture:** Kiosk-first flow, resilient OTP verification, offline-safe local queuing & reconciliation.
-- **Stack:** Next.js 16 · Bun · Firebase · Zod · Playwright
+- **[bak-cli](https://github.com/danielxxomg/bak-cli)** (`Go` · Homebrew & Scoop) — Cross-machine CLI to back up, restore, and sync skills, MCP servers, plugins, and agent configs across 8 AI coding tools (`Claude Code`, `Cursor`, `Codex`, `OpenCode`, `pi.dev`, and more).
+- **[commandgate](https://github.com/danielxxomg/commandgate)** (`TypeScript` · `Bun`) — Self-hosted OpenAI- and Anthropic-compatible local API gateway with multi-account key pooling, classified backoff retries, and adaptive pacing.
+- **[skill-lens](https://github.com/danielxxomg/skill-lens)** (`TypeScript`) — Session observability tool tracking available vs. actually loaded agent skills per main chat and sub-agent in `OpenCode V2` and `pi`.
+- **[omarchy-duolingo](https://github.com/danielxxomg/omarchy-duolingo)** (`Quickshell` · `QML`) — Real-time Wayland bar widget and overlay panel for Omarchy Linux monitoring daily streaks, multilingual progress, and smart evening reminders.
 
-[→ Live App](https://www.jumpingpark.lat/) · [→ Repo](https://github.com/danielxxomg/jumping_park_app) · [→ Case Study](https://github.com/danielxxomg/jumping_park_app/blob/main/docs/portfolio/CASE_STUDY.md)
+<h2>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/sec-stack-light.svg"><img src="./assets/sec-stack-dark.svg" width="100%" alt="Technical Stack"></picture>
+</h2>
 
-</td>
-<td width="33%" valign="top">
+| Layer | Technologies |
+| :--- | :--- |
+| **Web & Interfaces** | TypeScript, Next.js, React, Vue.js, Nuxt, Tailwind CSS, QML / Quickshell |
+| **Backend & Data** | Rust, Go, Python, Node.js, Bun, Hono, PostgreSQL, Supabase, Turso, Drizzle ORM, Firebase |
+| **Systems & Tooling** | Docker, MCP, CLI / TUI, Spec-Driven Dev (SDD), Playwright, GitHub Actions |
+| **Workstation & Edge** | CachyOS (Arch Linux), Hyprland, Neovim, Arduino / ESP32, Tauri 2 |
 
-### 🌱 Riego Inteligente (LoteVivo)
+<h2>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-telemetry-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/sec-telemetry-light.svg"><img src="./assets/sec-telemetry-dark.svg" width="100%" alt="Engineering Telemetry"></picture>
+</h2>
 
-> **Offline-First Smart Irrigation PWA**
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/github-stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/github-stats-light.svg"><img src="./assets/github-stats-dark.svg" width="414" alt="GitHub Telemetry: commits, pull requests, contributed repos, and 52-week cadence"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/top-langs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/top-langs-light.svg"><img src="./assets/top-langs-dark.svg" width="414" alt="Top Languages across owned repositories"></picture>
+</p>
 
-- **Problem:** Environmental monitoring and automated irrigation under intermittent rural connectivity.
-- **Architecture:** Service worker caching, local sensor telemetry buffer, ESP32/Arduino integration, push notifications.
-- **Stack:** TypeScript · Next.js · React · Firebase · Arduino/IoT
+<h2>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-nowplaying-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/sec-nowplaying-light.svg"><img src="./assets/sec-nowplaying-dark.svg" width="100%" alt="Now Playing"></picture>
+</h2>
 
-[→ Live App](https://uniminuto-riego-pwa.vercel.app/) · [→ Repo](https://github.com/danielxxomg/uniminuto-riego-pwa) · [→ Case Study](https://github.com/danielxxomg/uniminuto-riego-pwa/blob/main/docs/portfolio/CASE_STUDY.md)
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/capri-music-dark.webp"><source media="(prefers-color-scheme: light)" srcset="./assets/capri-music-light.webp"><img src="./assets/capri-music-dark.webp" width="108" alt="Animated Capri perched swaying to music"></picture>
+  <a href="https://now-playing-service.vercel.app/api/play"><img src="https://now-playing-service.vercel.app/api/now-playing.svg" width="540" alt="Now Playing on YouTube Music"></a>
+</p>
 
-</td>
-<td width="33%" valign="top">
-
-### <img src="./assets/nebulosa.png" width="20" height="20" valign="middle" alt="Nebulosa" /> NebulosaBot
-
-> **Event-Driven Discord Platform & Dashboard**
-
-- **Problem:** Scalable community moderation, economy & ticketing requiring zero event-loop lag and instant cache invalidation.
-- **Architecture:** 7-layer Tach boundary enforcement, TTLCache with Supabase Realtime CDC sync, thread pooling & Next.js Server Actions.
-- **Stack:** Python 3.11 · Next.js · Supabase · PostgreSQL · Tach
-
-[→ Repo](https://github.com/danielxxomg/NebulosaBot) · [→ Architecture Docs](https://github.com/danielxxomg/NebulosaBot/tree/master/Diagramas) · [→ Specs](https://github.com/danielxxomg/NebulosaBot/tree/master/openspec)
-
-</td>
-</tr>
-</table>
-
-> ⚡ **Systems & Agentic Tooling:** Creator of [bak-cli](https://github.com/danielxxomg/bak-cli) (Linux backup utility) and [commandgate](https://github.com/danielxxomg/commandgate) (CLI security gatekeeper). Active contributor to Spec-Driven Development (SDD) and Model Context Protocol (MCP) workflows.
-
----
-
-## Technical Stack & Tooling
-
-<div align="center">
-
-**Core Stack**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-42b883?style=for-the-badge&logo=vuedotjs&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-**Backend & Data**
-
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Drizzle ORM](https://img.shields.io/badge/Drizzle-C5F767?style=for-the-badge&logo=drizzle&logoColor=black)
-![Turso](https://img.shields.io/badge/Turso-000?style=for-the-badge&logo=turso&logoColor=4FF8D2)
-![Hono](https://img.shields.io/badge/Hono-FF6B00?style=for-the-badge&logo=hono&logoColor=white)
-
-**Systems & Workstation**
-
-![CachyOS](https://img.shields.io/badge/CachyOS-000?style=for-the-badge&logo=archlinux&logoColor=FFA500)
-![Hyprland](https://img.shields.io/badge/Hyprland-000?style=for-the-badge&logo=hyprland&logoColor=FFA500)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000?style=for-the-badge&logo=bun&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-**Exploring & Architecture**
-
-![Rust](https://img.shields.io/badge/Rust-000?style=for-the-badge&logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri_2-FFC131?style=for-the-badge&logo=tauri&logoColor=black)
-![MCP](https://img.shields.io/badge/MCP-4285F4?style=for-the-badge&labelColor=0f172a)
-![OpenCode](https://img.shields.io/badge/OpenCode-FF6B00?style=for-the-badge&labelColor=0f172a)
-![SDD](https://img.shields.io/badge/SDD-60A5FA?style=for-the-badge&labelColor=0f172a)
-
-</div>
-
----
-
-## Engineering Activity & Stats
-
-<div align="center">
-
-<img width="100%" src="https://streak-stats.demolab.com/?user=danielxxomg&theme=dark&hide_border=true&background=0f172a&stroke=FFA500&ring=FFA500&fire=ff6b6b&currStreakLabel=34d399&sideLabels=94a3b8&dates=94a3b8" />
-
-<br/>
-
-<img width="49%" src="./assets/github-stats.svg" alt="GitHub Stats" />
-<img width="49%" src="./assets/top-langs.svg" alt="Top Languages" />
-
-</div>
-
----
-
-## Now Playing
-
-<div align="center">
-
-<a href="https://now-playing-service.vercel.app/api/play">
-  <img src="https://now-playing-service.vercel.app/api/now-playing.svg" alt="Now Playing on YouTube Music" width="540" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-sebastian-bello-188990129/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/daniel_bello_2/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danielbello.dev@gmail.com)
-![Portfolio](https://img.shields.io/badge/Portfolio-coming_soon-FFA500?style=for-the-badge&labelColor=0f172a)
-
-</div>
+<p align="center">
+  <sub>Daniel Bello · Colombia · Software Development at UNIMINUTO · <a href="https://danielbello.app">danielbello.app</a> · <a href="mailto:danielbello.dev@gmail.com">danielbello.dev@gmail.com</a></sub><br>
+  <sub>Capri character animations &amp; visual direction inspired by <a href="https://github.com/lachydotmcg/capri-desktop">lachydotmcg/capri-desktop</a> (<a href="./THIRD_PARTY_NOTICES.md">Copyright 2026 Lachy, PolyForm Noncommercial 1.0.0</a>) · Fonts: Big Shoulders, Public Sans, Share Tech Mono (SIL OFL)</sub>
+</p>

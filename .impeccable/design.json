@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T04:06:36Z",
+  "title": "Design System: Capri Neon-Arcade",
+  "extensions": {
+    "colorMeta": {
+      "dark-canvas-ground": {
+        "role": "neutral",
+        "displayName": "Obsidian Ground",
+        "canonical": "#0b0914",
+        "tonalRamp": ["#201d30", "#352d58", "#4a3c86", "#614fb0", "#8779c3", "#ada4d6", "#d1cce5", "#f0eff5"]
+      },
+      "dark-plate": {
+        "role": "neutral",
+        "displayName": "Dark Plum Plate",
+        "canonical": "#120e19",
+        "tonalRamp": ["#241f2d", "#3e3252", "#59467c", "#765ca3", "#9783b9", "#b8aacf", "#d6d0e2", "#f2f0f5"]
+      },
+      "dark-stage": {
+        "role": "neutral",
+        "displayName": "Dark Stage Ground",
+        "canonical": "#150f1d",
+        "tonalRamp": ["#251e2e", "#403054", "#5c4280", "#7a57a8", "#9a7fbd", "#baa8d2", "#d7cee3", "#f2f0f5"]
+      },
+      "dark-surface": {
+        "role": "neutral",
+        "displayName": "Plum Charcoal Surface",
+        "canonical": "#1b1622",
+        "tonalRamp": ["#25212c", "#40364e", "#5d4c76", "#7b649b", "#9b89b3", "#baaecb", "#d8d2e0", "#f2f0f4"]
+      },
+      "dark-track": {
+        "role": "neutral",
+        "displayName": "Dark Cadence Track",
+        "canonical": "#272030",
+        "tonalRamp": ["#26212b", "#41374e", "#5e4e74", "#7c6699", "#9c8bb1", "#bbafca", "#d8d2df", "#f2f1f4"]
+      },
+      "dark-dot": {
+        "role": "neutral",
+        "displayName": "Dark Matrix Dot",
+        "canonical": "#2d2439",
+        "tonalRamp": ["#25212c", "#40364f", "#5e4b77", "#7b639c", "#9b88b4", "#bbaecc", "#d8d1e0", "#f2f0f4"]
+      },
+      "dark-border": {
+        "role": "neutral",
+        "displayName": "Dark Hairline Border",
+        "canonical": "#342a42",
+        "tonalRamp": ["#25212c", "#40364f", "#5d4b76", "#7b639c", "#9b89b4", "#baaecb", "#d8d2e0", "#f2f0f4"]
+      },
+      "dark-border-strong": {
+        "role": "neutral",
+        "displayName": "Dark Strong Perimeter",
+        "canonical": "#55456d",
+        "tonalRamp": ["#25212c", "#40364f", "#5d4b77", "#7a639c", "#9a88b4", "#baaecc", "#d7d1e0", "#f2f0f4"]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Porcelain Plate Ink",
+        "canonical": "#ece8f1",
+        "tonalRamp": ["#26202c", "#413550", "#5e4978", "#7c609f", "#9b87b6", "#bbadcd", "#d8d1e1", "#f2f0f4"]
+      },
+      "dark-muted": {
+        "role": "neutral",
+        "displayName": "Muted Lavender Grey",
+        "canonical": "#b4adc0",
+        "tonalRamp": ["#25232a", "#403b4a", "#5e546e", "#7b6f90", "#9b91ab", "#bab4c5", "#d8d4dd", "#f2f1f3"]
+      },
+      "dark-pink": {
+        "role": "primary",
+        "displayName": "Electric Pink Flood",
+        "canonical": "#fd004f",
+        "tonalRamp": ["#3f0d1d", "#7b0a2d", "#c2003d", "#ff0050", "#ff3d7a", "#ff7aa4", "#f9b8cd", "#fbeaef"]
+      },
+      "dark-pink-ink": {
+        "role": "primary",
+        "displayName": "Neon Pink Ink",
+        "canonical": "#ff5c8d",
+        "tonalRamp": ["#3f0d1c", "#7b0a2c", "#c2003a", "#ff004d", "#ff3d77", "#ff7aa2", "#f9b8cc", "#fbeaef"]
+      },
+      "dark-green": {
+        "role": "secondary",
+        "displayName": "Cyber Signal Green",
+        "canonical": "#01f76d",
+        "tonalRamp": ["#0e3f23", "#0a7a3b", "#01c155", "#01fe70", "#3efe92", "#7bfeb5", "#b8f9d5", "#eafaf1"]
+      },
+      "dark-cyan": {
+        "role": "tertiary",
+        "displayName": "Telemetry Cyan",
+        "canonical": "#3ad6eb",
+        "tonalRamp": ["#12363b", "#146570", "#129db0", "#18cfe7", "#4fdaed", "#87e6f3", "#beedf3", "#ebf7f9"]
+      },
+      "light-canvas-ground": {
+        "role": "neutral",
+        "displayName": "Pure White Ground",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#262626", "#424242", "#616161", "#808080", "#9e9e9e", "#bdbdbd", "#d9d9d9", "#f2f2f2"]
+      },
+      "light-plate": {
+        "role": "neutral",
+        "displayName": "Light Lavender Plate",
+        "canonical": "#f4f1f8",
+        "tonalRamp": ["#251e2f", "#403055", "#5c4181", "#7955aa", "#997ebe", "#baa7d3", "#d7cee4", "#f2eff5"]
+      },
+      "light-stage": {
+        "role": "neutral",
+        "displayName": "Light Stage Ground",
+        "canonical": "#ede8f5",
+        "tonalRamp": ["#241c30", "#3d2c59", "#583b87", "#744db2", "#9578c4", "#b7a3d7", "#d6cce6", "#f1eff6"]
+      },
+      "light-surface": {
+        "role": "neutral",
+        "displayName": "Light Chip Surface",
+        "canonical": "#ebe6f3",
+        "tonalRamp": ["#241e2f", "#3e2e56", "#593f83", "#7553ac", "#967cc0", "#b7a5d4", "#d6cde4", "#f2eff5"]
+      },
+      "light-track": {
+        "role": "neutral",
+        "displayName": "Light Cadence Track",
+        "canonical": "#d8d0e5",
+        "tonalRamp": ["#251f2d", "#3e3253", "#5a457d", "#775ba4", "#9782ba", "#b8aad0", "#d7cfe2", "#f2f0f5"]
+      },
+      "light-dot": {
+        "role": "neutral",
+        "displayName": "Light Matrix Dot",
+        "canonical": "#c7bdd8",
+        "tonalRamp": ["#25202d", "#3f3451", "#5a487a", "#775fa0", "#9885b7", "#b8acce", "#d7d0e1", "#f2f0f4"]
+      },
+      "light-border": {
+        "role": "neutral",
+        "displayName": "Light Plum Stroke",
+        "canonical": "#272030",
+        "tonalRamp": ["#26212b", "#41374e", "#5e4e74", "#7c6699", "#9c8bb1", "#bbafca", "#d8d2df", "#f2f1f4"]
+      },
+      "light-border-strong": {
+        "role": "neutral",
+        "displayName": "Light Obsidian Stroke",
+        "canonical": "#120e19",
+        "tonalRamp": ["#241f2d", "#3e3252", "#59467c", "#765ca3", "#9783b9", "#b8aacf", "#d6d0e2", "#f2f0f5"]
+      },
+      "light-ink": {
+        "role": "neutral",
+        "displayName": "Light Obsidian Ink",
+        "canonical": "#0b0914",
+        "tonalRamp": ["#201d30", "#352d58", "#4a3c86", "#614fb0", "#8779c3", "#ada4d6", "#d1cce5", "#f0eff5"]
+      },
+      "light-muted": {
+        "role": "neutral",
+        "displayName": "Light Plum Slate",
+        "canonical": "#453c54",
+        "tonalRamp": ["#25222a", "#40394c", "#5d5171", "#7a6a95", "#9a8eae", "#bab2c8", "#d7d3de", "#f2f1f4"]
+      },
+      "light-pink": {
+        "role": "primary",
+        "displayName": "Light Electric Pink",
+        "canonical": "#fd004f",
+        "tonalRamp": ["#3f0d1d", "#7b0a2d", "#c2003d", "#ff0050", "#ff3d7a", "#ff7aa4", "#f9b8cd", "#fbeaef"]
+      },
+      "light-pink-ink": {
+        "role": "primary",
+        "displayName": "Accessible Light Pink Ink",
+        "canonical": "#b80038",
+        "tonalRamp": ["#3f0d1d", "#7b0a2c", "#c2003b", "#ff004e", "#ff3d78", "#ff7aa3", "#f9b8cc", "#fbeaef"]
+      },
+      "light-green": {
+        "role": "secondary",
+        "displayName": "Light Emerald Signal",
+        "canonical": "#007a36",
+        "tonalRamp": ["#0d3f23", "#0a7b3c", "#00c256", "#00ff71", "#3dff93", "#7affb5", "#b8f9d5", "#eafbf1"]
+      },
+      "light-green-ink": {
+        "role": "secondary",
+        "displayName": "Accessible Forest Ink",
+        "canonical": "#00692e",
+        "tonalRamp": ["#0d3f23", "#0a7b3b", "#00c255", "#00ff70", "#3dff92", "#7affb4", "#b8f9d5", "#eafbf1"]
+      },
+      "light-cyan": {
+        "role": "tertiary",
+        "displayName": "Accessible Light Cyan",
+        "canonical": "#006275",
+        "tonalRamp": ["#0d373f", "#0a687b", "#00a2c2", "#00d6ff", "#3de0ff", "#7ae9ff", "#b8eff9", "#eaf8fb"]
+      },
+      "light-amber-js": {
+        "role": "tertiary",
+        "displayName": "Accessible JS Amber",
+        "canonical": "#c9a800",
+        "tonalRamp": ["#3f370d", "#7b680a", "#c2a200", "#ffd500", "#ffdf3d", "#ffe97a", "#f9efb8", "#fbf8ea"]
+      },
+      "host-github-dark": {
+        "role": "neutral",
+        "displayName": "GitHub Primer Dark Canvas",
+        "canonical": "#0d1117",
+        "tonalRamp": ["#1f252d", "#333f52", "#465c7c", "#5c78a3", "#8399b9", "#aab9cf", "#d0d7e2", "#f0f2f5"]
+      },
+      "host-github-light": {
+        "role": "neutral",
+        "displayName": "GitHub Primer Light Canvas",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#262626", "#424242", "#616161", "#808080", "#9e9e9e", "#bdbdbd", "#d9d9d9", "#f2f2f2"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display (Big Shoulders 800)",
+        "purpose": "Hero primary identity title compiled to vector <path> outlines with dual glitch slice layers."
+      },
+      "headline": {
+        "displayName": "Headline (Big Shoulders 800)",
+        "purpose": "Hero role subhead, section headers, project banner titles, CTA buttons, and compact link pills."
+      },
+      "title": {
+        "displayName": "KPI Title (Big Shoulders 800)",
+        "purpose": "High-impact numeric counters on the GitHub Telemetry card (commits, pull requests, repos, active days)."
+      },
+      "body": {
+        "displayName": "Body (Public Sans)",
+        "purpose": "Hero focus lines, flagship project subtitles, and Top Languages uppercase labels."
+      },
+      "label": {
+        "displayName": "Mono Label (Share Tech Mono)",
+        "purpose": "Stage LOC/EDU/ENV/CMD readouts, header badges, stack chips, metric captions, and percentage readouts."
+      },
+      "markdown-body": {
+        "displayName": "GitHub Primer Prose",
+        "purpose": "Native GitHub README Problem/Architecture bullets, 4-layer stack table, and attribution colophon."
+      }
+    },
+    "shadows": [
+      {
+        "name": "flat-rest-plane",
+        "value": "none",
+        "purpose": "All Capri plates sit flat at rest without drop shadows; depth comes strictly from stepped obsidian/lavender surfaces, 1.2px-3px strokes, and corner brackets."
+      }
+    ],
+    "motion": [
+      {
+        "name": "glitch-slice-one",
+        "value": "7s steps(1) infinite",
+        "purpose": "Horizontal green glitch offset (+10px / -14px) across upper hero title clip slice; disabled when prefers-reduced-motion: reduce is active."
+      },
+      {
+        "name": "glitch-slice-two",
+        "value": "7s steps(1) infinite",
+        "purpose": "Horizontal off-white glitch offset (-10px / +8px) across lower hero title clip slice; disabled when prefers-reduced-motion: reduce is active."
+      },
+      {
+        "name": "status-dot-pulse",
+        "value": "2.4s ease-in-out infinite",
+        "purpose": "Gentle opacity pulse (1.0 to 0.35) on the cyber-green indicator dot inside OPEN TO ROLES; pinned to 1.0 under reduced motion."
+      },
+      {
+        "name": "capri-idle-sprite",
+        "value": "~125ms/frame WebP loop",
+        "purpose": "Animated Capri character idle loop rendered inside the 354x260 chamfered dotted stage."
+      },
+      {
+        "name": "capri-music-sprite",
+        "value": "~41ms/frame WebP loop",
+        "purpose": "Animated Capri music perch loop anchored flush to the green horizon bar inside the 108x130 footer stage."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "390px"
+      },
+      {
+        "name": "desktop",
+        "value": "896px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Hero Plate",
+      "kind": "card",
+      "refersTo": "hero-plate",
+      "description": "Flooded electric-pink chamfered identity plate linking to danielbello.app with glitch display title, divider rule, availability pill, and corner notch.",
+      "html": "<a class=\"ds-hero-plate\" href=\"https://danielbello.app\">\n  <div class=\"ds-hero-title-wrap\">\n    <span class=\"ds-hero-title\">DANIEL BELLO</span>\n    <span class=\"ds-hero-glitch-a\" aria-hidden=\"true\">DANIEL BELLO</span>\n    <span class=\"ds-hero-glitch-b\" aria-hidden=\"true\">DANIEL BELLO</span>\n  </div>\n  <div class=\"ds-hero-rule\"></div>\n  <div class=\"ds-hero-role\">FULL-STACK SOFTWARE ENGINEER &amp; SYSTEMS BUILDER</div>\n  <p class=\"ds-hero-focus\">Resilient web platforms, offline-first IoT,<br>and Rust, TypeScript &amp; Go developer tooling.</p>\n  <span class=\"ds-hero-status\"><span class=\"ds-hero-dot\"></span>OPEN TO ROLES</span>\n  <span class=\"ds-hero-notch\" aria-hidden=\"true\"></span>\n</a>",
+      "css": ".ds-hero-plate { position: relative; display: block; width: 474px; max-width: 100%; min-height: 260px; padding: 24px 25px 22px; background: #fd004f; color: #0b0914; text-decoration: none; font-family: 'Public Sans', -apple-system, BlinkMacSystemFont, sans-serif; clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px), calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px); transition: filter 0.16s ease, transform 0.16s ease; }\n.ds-hero-plate:hover { filter: brightness(1.06); transform: translateY(-2px); }\n.ds-hero-plate:focus-visible { outline: 2px solid #01f76d; outline-offset: 3px; }\n.ds-hero-plate:active { transform: translateY(0); }\n.ds-hero-title-wrap { position: relative; line-height: 0.92; margin-bottom: 10px; }\n.ds-hero-title, .ds-hero-glitch-a, .ds-hero-glitch-b { display: block; font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 800; font-size: 64px; letter-spacing: -0.01em; color: #0b0914; }\n.ds-hero-glitch-a, .ds-hero-glitch-b { position: absolute; left: 0; top: 0; pointer-events: none; opacity: 0; }\n.ds-hero-glitch-a { color: #01f76d; clip-path: inset(26% 0 54% 0); animation: dsGlitchOne 7s steps(1) infinite; }\n.ds-hero-glitch-b { color: #ece8f1; clip-path: inset(60% 0 22% 0); animation: dsGlitchTwo 7s steps(1) infinite; }\n.ds-hero-rule { width: 80px; height: 3px; background: #0b0914; margin: 10px 0 8px; }\n.ds-hero-role { font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 0.02em; color: #0b0914; margin-bottom: 10px; }\n.ds-hero-focus { margin: 0 0 18px; font-size: 14px; font-weight: 700; line-height: 1.35; color: #0b0914; }\n.ds-hero-status { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; background: #0b0914; color: #01f76d; font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 800; font-size: 16px; letter-spacing: 0.05em; clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px); }\n.ds-hero-dot { width: 7px; height: 7px; border-radius: 50%; background: #01f76d; animation: dsPulseDot 2.4s ease-in-out infinite; }\n.ds-hero-notch { position: absolute; right: 0; bottom: 0; width: 104px; height: 24px; background: #0b0914; border-top: 2px solid #01f76d; clip-path: polygon(24px 0, 100% 0, 100% 100%, 0 100%); }\n@keyframes dsGlitchOne { 0%, 91%, 100% { opacity: 0; transform: translateX(0); } 92% { opacity: 0.9; transform: translateX(5px); } 93.5% { opacity: 0.9; transform: translateX(-7px); } 95% { opacity: 0; } }\n@keyframes dsGlitchTwo { 0%, 92.5%, 100% { opacity: 0; transform: translateX(0); } 93% { opacity: 0.85; transform: translateX(-5px); } 94.5% { opacity: 0.85; transform: translateX(4px); } 96% { opacity: 0; } }\n@keyframes dsPulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }\n@media (prefers-reduced-motion: reduce) { .ds-hero-glitch-a, .ds-hero-glitch-b, .ds-hero-dot { animation: none; } .ds-hero-glitch-a, .ds-hero-glitch-b { opacity: 0; } .ds-hero-dot { opacity: 1; } }"
+    },
+    {
+      "name": "Capri Stage Card",
+      "kind": "custom",
+      "refersTo": "capri-stage",
+      "description": "Dotted dark chamfered stage hosting the animated Capri sprite silhouette alongside the floating obsidian workstation telemetry card.",
+      "html": "<div class=\"ds-capri-stage-frame\">\n  <div class=\"ds-capri-stage\">\n    <svg class=\"ds-capri-sprite-ph\" viewBox=\"0 0 120 180\" width=\"120\" height=\"180\" aria-label=\"Capri animated stage silhouette placeholder\">\n      <polygon points=\"38,24 82,24 94,54 88,92 102,162 18,162 32,92 26,54\" fill=\"#272030\" stroke=\"#55456d\" stroke-width=\"2\" />\n      <polygon points=\"36,24 44,6 54,24\" fill=\"#fd004f\" />\n      <polygon points=\"66,24 76,6 84,24\" fill=\"#01f76d\" />\n      <rect x=\"42\" y=\"52\" width=\"10\" height=\"6\" fill=\"#01f76d\" />\n      <rect x=\"68\" y=\"52\" width=\"10\" height=\"6\" fill=\"#01f76d\" />\n      <line x1=\"24\" y1=\"168\" x2=\"96\" y2=\"168\" stroke=\"#01f76d\" stroke-width=\"3\" />\n    </svg>\n    <div class=\"ds-stage-card-frame\">\n      <div class=\"ds-stage-card\">\n        <div class=\"ds-stage-row\"><span class=\"ds-stage-key\">LOC</span><span class=\"ds-stage-val\">COLOMBIA</span></div>\n        <div class=\"ds-stage-row\"><span class=\"ds-stage-key\">EDU</span><span class=\"ds-stage-val\">UNIMINUTO</span></div>\n        <div class=\"ds-stage-row\"><span class=\"ds-stage-key\">ENV</span><span class=\"ds-stage-val\">CACHYOS + HYPRLAND</span></div>\n        <div class=\"ds-stage-row\"><span class=\"ds-stage-key\">CMD</span><span class=\"ds-stage-val\">RUST · TS · GO</span></div>\n        <div class=\"ds-stage-bar\"></div>\n      </div>\n    </div>\n  </div>\n</div>",
+      "css": ".ds-capri-stage-frame { width: 354px; max-width: 100%; padding: 2px; background: #55456d; clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px); }\n.ds-capri-stage { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 256px; padding: 14px 12px; background-color: #150f1d; background-image: radial-gradient(#2d2439 1.5px, transparent 0); background-size: 18px 18px; clip-path: polygon(11px 0, calc(100% - 11px) 0, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0 calc(100% - 11px), 0 11px); }\n.ds-capri-stage::before { content: \"\"; position: absolute; top: 0; left: 0; width: 24px; height: 18px; border-top: 2px solid #01f76d; border-left: 2px solid #01f76d; pointer-events: none; }\n.ds-capri-stage::after { content: \"\"; position: absolute; right: 0; bottom: 0; width: 24px; height: 18px; border-right: 2px solid #fd004f; border-bottom: 2px solid #fd004f; pointer-events: none; }\n.ds-capri-sprite-ph { flex: 0 0 116px; height: 180px; }\n.ds-stage-card-frame { flex: 1; padding: 1.5px; background: #55456d; clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0 calc(100% - 7px), 0 7px); }\n.ds-stage-card { position: relative; padding: 12px 10px 14px; background: #0b0914; clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px); font-family: 'Share Tech Mono', ui-monospace, monospace; }\n.ds-stage-row { display: flex; align-items: baseline; gap: 8px; line-height: 1.85; }\n.ds-stage-key { font-size: 11px; color: #01f76d; flex: 0 0 26px; }\n.ds-stage-val { font-size: 12px; color: #ece8f1; white-space: nowrap; }\n.ds-stage-bar { margin-top: 8px; width: 56px; height: 3px; background: #01f76d; }"
+    },
+    {
+      "name": "Primary CTA Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-contrast cyber-green primary action plate with obsidian typography, inline vector arrow, and pink bottom-right accent bracket.",
+      "html": "<a class=\"ds-btn-primary\" href=\"https://danielbello.app\">\n  <span>PORTFOLIO · DANIELBELLO.APP</span>\n  <svg width=\"12\" height=\"12\" viewBox=\"0 0 14 14\" fill=\"none\" aria-hidden=\"true\"><path d=\"M2 12L12 2M5 2H12V9\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"square\" /></svg>\n</a>",
+      "css": ".ds-btn-primary { position: relative; display: inline-flex; align-items: center; gap: 7px; height: 38px; padding: 0 17px; background: #01f76d; color: #0b0914; text-decoration: none; font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 0.05em; clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0 calc(100% - 7px), 0 7px); transition: background-color 0.15s ease, transform 0.15s ease; }\n.ds-btn-primary::after { content: \"\"; position: absolute; right: 1px; bottom: 1px; width: 12px; height: 12px; border-right: 3px solid #fd004f; border-bottom: 3px solid #fd004f; pointer-events: none; }\n.ds-btn-primary:hover { background: #3dff93; transform: translateY(-1px); }\n.ds-btn-primary:focus-visible { outline: 2px solid #fd004f; outline-offset: 2px; }\n.ds-btn-primary:active { transform: translateY(0); background: #00d95f; }"
+    },
+    {
+      "name": "Secondary CTA Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Dark plum-plate secondary contact button with strong perimeter stroke, porcelain ink, vector arrow, and green corner accent.",
+      "html": "<span class=\"ds-btn-secondary-wrap\">\n  <a class=\"ds-btn-secondary\" href=\"mailto:danielbello.dev@gmail.com\">\n    <span>EMAIL</span>\n    <svg width=\"12\" height=\"12\" viewBox=\"0 0 14 14\" fill=\"none\" aria-hidden=\"true\"><path d=\"M2 12L12 2M5 2H12V9\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"square\" /></svg>\n  </a>\n</span>",
+      "css": ".ds-btn-secondary-wrap { display: inline-block; padding: 2px; background: #55456d; clip-path: polygon(7px 0, calc(100% - 7px) 0, 100% 7px, 100% calc(100% - 7px), calc(100% - 7px) 100%, 7px 100%, 0 calc(100% - 7px), 0 7px); transition: background-color 0.15s ease, transform 0.15s ease; }\n.ds-btn-secondary { position: relative; display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 16px; background: #120e19; color: #ece8f1; text-decoration: none; font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 0.05em; clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px); transition: background-color 0.15s ease; }\n.ds-btn-secondary::after { content: \"\"; position: absolute; right: 0; bottom: 0; width: 11px; height: 11px; border-right: 3px solid #01f76d; border-bottom: 3px solid #01f76d; pointer-events: none; }\n.ds-btn-secondary-wrap:hover { background: #01f76d; transform: translateY(-1px); }\n.ds-btn-secondary-wrap:hover .ds-btn-secondary { background: #1b1622; }\n.ds-btn-secondary:focus-visible { outline: 2px solid #01f76d; outline-offset: 2px; }\n.ds-btn-secondary-wrap:active { transform: translateY(0); }"
+    },
+    {
+      "name": "Accent Link Pill",
+      "kind": "chip",
+      "refersTo": "pill-accent",
+      "description": "Compact 27px-tall chamfered project action chip paired across Live App, Source Repo, and Documentation destinations.",
+      "html": "<div class=\"ds-pill-row\">\n  <a class=\"ds-pill-accent\" href=\"https://www.jumpingpark.lat/\">\n    <span>LIVE APP</span>\n    <svg width=\"10\" height=\"10\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\"><path d=\"M2 10L10 2M4 2H10V8\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"square\" /></svg>\n  </a>\n  <span class=\"ds-pill-surface-wrap\">\n    <a class=\"ds-pill-surface\" href=\"https://github.com/danielxxomg/jumping_park_app\">\n      <span>SOURCE REPO</span>\n      <svg width=\"10\" height=\"10\" viewBox=\"0 0 12 12\" fill=\"none\" aria-hidden=\"true\"><path d=\"M2 10L10 2M4 2H10V8\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"square\" /></svg>\n    </a>\n  </span>\n</div>",
+      "css": ".ds-pill-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }\n.ds-pill-accent { display: inline-flex; align-items: center; gap: 5px; height: 27px; padding: 0 12px; background: #01f76d; color: #0b0914; text-decoration: none; font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 800; font-size: 12px; letter-spacing: 0.05em; clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0 calc(100% - 5px), 0 5px); transition: background-color 0.15s ease; }\n.ds-pill-accent:hover { background: #3dff93; }\n.ds-pill-accent:focus-visible { outline: 2px solid #fd004f; outline-offset: 2px; }\n.ds-pill-accent:active { background: #00d95f; }\n.ds-pill-surface-wrap { display: inline-block; padding: 1.5px; background: #55456d; clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0 calc(100% - 5px), 0 5px); transition: background-color 0.15s ease; }\n.ds-pill-surface { display: inline-flex; align-items: center; gap: 5px; height: 24px; padding: 0 11px; background: #1b1622; color: #ece8f1; text-decoration: none; font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 800; font-size: 12px; letter-spacing: 0.05em; clip-path: polygon(4px 0, calc(100% - 4px) 0, 100% 4px, 100% calc(100% - 4px), calc(100% - 4px) 100%, 4px 100%, 0 calc(100% - 4px), 0 4px); }\n.ds-pill-surface-wrap:hover { background: #fd004f; }\n.ds-pill-surface:focus-visible { outline: 2px solid #01f76d; outline-offset: 2px; }"
+    },
+    {
+      "name": "Section Header",
+      "kind": "nav",
+      "refersTo": "section-header",
+      "description": "Unboxed Capri typographic h2 banner pairing a pink diamond marker, hairline rule, right-hand tag badge, and GitHub anchor underline.",
+      "html": "<div class=\"ds-section-header\">\n  <svg class=\"ds-section-diamond\" width=\"18\" height=\"18\" viewBox=\"0 0 18 18\" aria-hidden=\"true\"><polygon points=\"9,1 17,9 9,17 1,9\" fill=\"#fd004f\" /></svg>\n  <span class=\"ds-section-title\">FEATURED PRODUCTION SYSTEMS</span>\n  <span class=\"ds-section-rule\" aria-hidden=\"true\"></span>\n  <span class=\"ds-section-tag-wrap\"><span class=\"ds-section-tag\">VERIFIED REPOS</span></span>\n</div>",
+      "css": ".ds-section-header { display: flex; align-items: center; gap: 12px; width: 100%; max-width: 720px; padding: 6px 4px 10px; background: #0d1117; border-bottom: 1px solid #30363d; }\n.ds-section-diamond { flex: 0 0 16px; }\n.ds-section-title { font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 800; font-size: 24px; letter-spacing: 0.02em; color: #ece8f1; white-space: nowrap; }\n.ds-section-rule { flex: 1 1 20px; height: 1.5px; background: #342a42; min-width: 16px; }\n.ds-section-tag-wrap { padding: 1.5px; background: #342a42; clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px); }\n.ds-section-tag { display: block; padding: 4px 12px; background: #120e19; color: #01f76d; font-family: 'Share Tech Mono', ui-monospace, monospace; font-size: 13px; white-space: nowrap; clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0 calc(100% - 5px), 0 5px); }"
+    },
+    {
+      "name": "Flagship Project Banner",
+      "kind": "card",
+      "refersTo": "project-banner",
+      "description": "Two-row chamfered project header plate with opposing green/pink corner brackets, uppercase title, stack chip, and muted subtitle.",
+      "html": "<div class=\"ds-project-banner-wrap\">\n  <div class=\"ds-project-banner\">\n    <div class=\"ds-project-top\">\n      <span class=\"ds-project-title\">JUMPING PARK</span>\n      <span class=\"ds-project-stack-wrap\"><span class=\"ds-project-stack\">NEXT.JS 16 · BUN · FIREBASE</span></span>\n    </div>\n    <p class=\"ds-project-sub\">Digital Consent Platform for Commercial Kiosks</p>\n  </div>\n</div>",
+      "css": ".ds-project-banner-wrap { width: 100%; max-width: 720px; padding: 1.5px; background: #342a42; clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px); }\n.ds-project-banner { position: relative; padding: 16px 22px 18px; background: #120e19; clip-path: polygon(11px 0, calc(100% - 11px) 0, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0 calc(100% - 11px), 0 11px); }\n.ds-project-banner::before { content: \"\"; position: absolute; top: 8px; left: 8px; width: 12px; height: 12px; border-top: 2px solid #01f76d; border-left: 2px solid #01f76d; pointer-events: none; }\n.ds-project-banner::after { content: \"\"; position: absolute; right: 8px; bottom: 8px; width: 12px; height: 12px; border-right: 2px solid #fd004f; border-bottom: 2px solid #fd004f; pointer-events: none; }\n.ds-project-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }\n.ds-project-title { font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 800; font-size: 26px; letter-spacing: 0.02em; color: #ece8f1; }\n.ds-project-stack-wrap { padding: 1.5px; background: #01f76d; clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px); }\n.ds-project-stack { display: block; padding: 5px 12px; background: #1b1622; color: #01f76d; font-family: 'Share Tech Mono', ui-monospace, monospace; font-size: 13px; clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0 calc(100% - 5px), 0 5px); }\n.ds-project-sub { margin: 0; font-family: 'Public Sans', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 600; font-size: 15px; color: #b4adc0; }"
+    },
+    {
+      "name": "GitHub Telemetry Card",
+      "kind": "card",
+      "refersTo": "telemetry-card",
+      "description": "Chamfered 414x230 telemetry card displaying yearly GraphQL KPI numerals, ACTIVE badge, and multi-tier 52-week contribution cadence bars.",
+      "html": "<div class=\"ds-telemetry-wrap\">\n  <div class=\"ds-telemetry-card\">\n    <div class=\"ds-telemetry-head\">\n      <div class=\"ds-telemetry-title-group\">\n        <svg width=\"10\" height=\"10\" viewBox=\"0 0 10 10\" aria-hidden=\"true\"><polygon points=\"5,0 10,5 5,10 0,5\" fill=\"#fd004f\" /></svg>\n        <span class=\"ds-telemetry-title\">GITHUB TELEMETRY // 365D</span>\n      </div>\n      <span class=\"ds-telemetry-badge\"><span class=\"ds-telemetry-bdot\"></span>ACTIVE</span>\n    </div>\n    <div class=\"ds-telemetry-grid\">\n      <div class=\"ds-kpi\"><div class=\"ds-kpi-val ds-kpi-ink\">1,248</div><div class=\"ds-kpi-lbl\">COMMITS (YEAR)</div></div>\n      <div class=\"ds-kpi ds-kpi-div\"><div class=\"ds-kpi-val ds-kpi-pink\">84</div><div class=\"ds-kpi-lbl\">PULL REQUESTS</div></div>\n      <div class=\"ds-kpi ds-kpi-div\">\n        <div class=\"ds-kpi-val-sm ds-kpi-green\">19</div><div class=\"ds-kpi-lbl\">CONTRIBUTED REPOS</div>\n        <div class=\"ds-kpi-val-xs ds-kpi-ink\">21D / 146D</div><div class=\"ds-kpi-lbl\">PEAK / ACTIVE DAYS</div>\n      </div>\n    </div>\n    <div class=\"ds-cadence-lbl\">52-WEEK CADENCE</div>\n    <div class=\"ds-cadence-bars\" aria-hidden=\"true\">\n      <span style=\"height:22%;background:#272030\"></span><span style=\"height:45%;background:#55456d\"></span><span style=\"height:72%;background:#01f76d\"></span><span style=\"height:52%;background:#fd004f\"></span><span style=\"height:88%;background:#01f76d\"></span><span style=\"height:38%;background:#fd004f\"></span><span style=\"height:18%;background:#272030\"></span><span style=\"height:66%;background:#01f76d\"></span><span style=\"height:48%;background:#fd004f\"></span><span style=\"height:26%;background:#55456d\"></span><span style=\"height:94%;background:#01f76d\"></span><span style=\"height:60%;background:#fd004f\"></span>\n    </div>\n  </div>\n</div>",
+      "css": ".ds-telemetry-wrap { width: 414px; max-width: 100%; padding: 1.5px; background: #342a42; clip-path: polygon(11px 0, calc(100% - 11px) 0, 100% 11px, 100% calc(100% - 11px), calc(100% - 11px) 100%, 11px 100%, 0 calc(100% - 11px), 0 11px); }\n.ds-telemetry-card { position: relative; padding: 14px 22px 16px; background: #120e19; clip-path: polygon(10px 0, calc(100% - 10px) 0, 100% 10px, 100% calc(100% - 10px), calc(100% - 10px) 100%, 10px 100%, 0 calc(100% - 10px), 0 10px); }\n.ds-telemetry-card::before { content: \"\"; position: absolute; top: 8px; left: 8px; width: 10px; height: 10px; border-top: 2px solid #01f76d; border-left: 2px solid #01f76d; pointer-events: none; }\n.ds-telemetry-card::after { content: \"\"; position: absolute; right: 8px; bottom: 8px; width: 10px; height: 10px; border-right: 2px solid #fd004f; border-bottom: 2px solid #fd004f; pointer-events: none; }\n.ds-telemetry-head { display: flex; align-items: center; justify-content: space-between; padding-bottom: 10px; border-bottom: 1.5px solid #342a42; margin-bottom: 12px; }\n.ds-telemetry-title-group { display: flex; align-items: center; gap: 8px; }\n.ds-telemetry-title { font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 800; font-size: 19px; letter-spacing: 0.02em; color: #ece8f1; }\n.ds-telemetry-badge { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; background: #0b0914; color: #01f76d; font-family: 'Share Tech Mono', ui-monospace, monospace; font-size: 11px; clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0 calc(100% - 5px), 0 5px); }\n.ds-telemetry-bdot { width: 5px; height: 5px; border-radius: 50%; background: #01f76d; }\n.ds-telemetry-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; padding-bottom: 10px; border-bottom: 1.5px solid #342a42; margin-bottom: 10px; }\n.ds-kpi-div { padding-left: 10px; border-left: 1px solid #342a42; }\n.ds-kpi-val { font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 800; font-size: 38px; line-height: 1; }\n.ds-kpi-val-sm { font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 800; font-size: 25px; line-height: 1; }\n.ds-kpi-val-xs { font-family: 'Big Shoulders', Impact, sans-serif; font-weight: 800; font-size: 21px; line-height: 1.1; margin-top: 6px; }\n.ds-kpi-ink { color: #ece8f1; }\n.ds-kpi-pink { color: #ff5c8d; }\n.ds-kpi-green { color: #01f76d; }\n.ds-kpi-lbl { font-family: 'Share Tech Mono', ui-monospace, monospace; font-size: 10px; color: #b4adc0; margin-top: 3px; }\n.ds-cadence-lbl { font-family: 'Share Tech Mono', ui-monospace, monospace; font-size: 11px; color: #b4adc0; margin-bottom: 6px; }\n.ds-cadence-bars { display: flex; align-items: flex-end; gap: 4px; height: 38px; }\n.ds-cadence-bars span { flex: 1; display: block; min-height: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Animated Arcade Command Stage",
+    "overview": "Capri Neon-Arcade translates the character-driven world of `capriai.app` and `lachydotmcg/capri-desktop` into a GitHub-sanitized Profile README engineered to read in under ten seconds for hiring managers while holding technical depth for senior peers. Because GitHub strips custom `<style>`, `<script>`, CSS grid, and `@media` queries from `README.md`, every typographic plate, chamfered card, and animated stage is pre-compiled by first-party Python tooling (`scripts/svg_utils.py`, `scripts/build_assets.py`, and `scripts/generate_stats.py`) into dual-theme `<picture>` SVG and animated WebP assets, while prose, architecture bullets, and the 4-layer capability table render in native GitHub Primer Markdown.\n\nThe shipped build sharpened the original direction brief (`readme-md.md`) by refining raw surface seams and stripping redundant ornament. Instead of placing bare `perch-music.webp` directly on the footer canvas, the generator composites it onto chamfered dotted stage plates (`capri-music-dark.webp` and `capri-music-light.webp`) with a signal-green perch floor ledge so the sprite sits flush at matching `130px` height beside the external `Now Playing` card. The build also intentionally omitted the `GITHUB // @DANIELXXOMG` hero eyebrow, duplicate internal hero CTAs (routing hero clicks to `https://danielbello.app` and keeping primary/secondary actions in a dedicated button bar directly beneath), left vertical accent bars on headers, and decorative macOS 3-dot window chrome on the stage readout card.\n\nAnimated Capri sprites (`idle.webp` and `perch-music.webp`) are used under the PolyForm Noncommercial License 1.0.0 (`Copyright 2026 Lachy`, sourced from `lachydotmcg/capri-desktop` and documented in `THIRD_PARTY_NOTICES.md`).",
+    "keyCharacteristics": [
+      "Flooded electric pink (`#fd004f`) hero command plate paired against deep obsidian (`#0b0914`) ink and animated Capri WebP sprites (`354x260` stage, `108x130` footer perch)",
+      "Strict dual-theme parity via `<picture>` `prefers-color-scheme` branching against GitHub Dark (`#0d1117`) and Light (`#ffffff`) host canvases",
+      "8-sided 45° octagonal chamfer geometry (`0px` circular border radius) framed by opposing green/pink L-brackets and flat tonal plane contrast without drop shadows",
+      "SIL OFL typography (`Big Shoulders 800`, `Public Sans`, `Share Tech Mono`) compiled directly into crisp SVG `<path>` outlines via `fontTools` so GitHub's `camo.githubusercontent.com` proxy never falls back to system fonts",
+      "Wrap-first single-row desktop geometry (`354 + 474 = 828` hero pair, `414 + 414 = 828` telemetry pair) that stacks cleanly to a single column on `390px` mobile without layout `<table>`s"
+    ],
+    "rules": [
+      {
+        "name": "The Dual-Canvas Inversion Rule",
+        "body": "Every generated SVG and animated WebP ships as a paired `-dark` and `-light` artifact selected via `<picture>` `prefers-color-scheme` media sources so plates blend into GitHub Dark (`#0d1117`) and Light (`#ffffff`) canvases without dark stickers floating on white pages.",
+        "section": "colors"
+      },
+      {
+        "name": "The Dark-Ground Hero Flood Rule",
+        "body": "Text placed over `#fd004f` electric pink or `#01f76d` signal green always uses `#0b0914` obsidian ink rather than white, preserving high contrast across both Dark and Light variants.",
+        "section": "colors"
+      },
+      {
+        "name": "The Accessible Light-Ink Shift Rule",
+        "body": "Neon dark-mode accents (`#01f76d`, `#ff5c8d`, `#3ad6eb`, `#f1e05a`) never appear directly as text or thin bars on `#f4f1f8` / `#ebe6f3` light plates; they step down to `#00692e` / `#007a36`, `#b80038`, `#006275`, and `#c9a800`.",
+        "section": "colors"
+      },
+      {
+        "name": "The Vector-Baked Typography Rule",
+        "body": "Every SVG asset converts text glyphs into exact vector `<path>` geometry at build time using `fontTools.pens.svgPathPen`, guaranteeing pixel-exact `Big Shoulders`, `Public Sans`, and `Share Tech Mono` rendering across GitHub's `camo` image proxy without external font loading.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mobile Legibility Floor Rule",
+        "body": "Full-width section headers and project banners standardize on a `720px` SVG `viewBox` with `>= 23px` subtitle/tag text (`>= 10.8px` rendered), while half-width `828px` telemetry cards enforce `>= 26px` label typography (`>= 10.7px` rendered), clearing `10px` everywhere inside a `340px` mobile column.",
+        "section": "typography"
+      },
+      {
+        "name": "The Zero-Shadow Tonal Plane Rule",
+        "body": "Never simulate depth with CSS or SVG drop shadows, glow filters, or soft blur gradients; separate stacked layers exclusively through stepped obsidian/lavender fills and crisp `1.2px–3px` strokes.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Corner-Bracket Framing Rule",
+        "body": "Major structural cards (`proj-*`, `github-stats`, `top-langs`, `capri-stage`) reinforce their chamfered perimeter with opposing `2px–3px` L-shaped corner brackets (`#01f76d` / `#007a36` paired opposite `#fd004f`) inset `10–16` SVG units from the outer edge.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** ship synchronized `-dark` and `-light` variants inside `<picture>` `prefers-color-scheme` tags for every generated SVG and WebP asset.",
+      "**Do** compile all SVG typography to `<path>` outlines via `scripts/svg_utils.py` (`fontTools`) and draw directional `↗` arrows as vector strokes so GitHub's proxy renders identically everywhere.",
+      "**Do** size side-by-side inline `<picture>` rows to `<= 828px` total CSS width (`354 + 474` and `414 + 414`) without HTML layout `<table>` wrappers so `390px` mobile viewports stack cleanly with zero horizontal scroll.",
+      "**Do** keep `viewBox` width at `720px` (with `>= 23px` subtitle/tag text) on full-width banners and headers, and `>= 26px` labels inside `828px` telemetry cards, so `390px` mobile rendering clears `10px` everywhere.",
+      "**Do** retain Light-mode contrast shifts (`#b80038`, `#007a36`, `#00692e`, `#006275`, `#c9a800`) and `1.2px` Light language bar borders.",
+      "**Do** preserve PolyForm Noncommercial 1.0.0 attribution (`Copyright 2026 Lachy`, `lachydotmcg/capri-desktop`, `THIRD_PARTY_NOTICES.md`) wherever Capri sprites appear."
+    ],
+    "donts": [
+      "**Don't** add drop shadows, glow filters, or soft blur boxes (`box-shadow` remains `none` across the system).",
+      "**Don't** reintroduce eyebrows/kickers (`GITHUB // @DANIELXXOMG`), duplicate hero CTAs, left vertical accent bars on headers, or decorative macOS 3-dot window chrome.",
+      "**Don't** embed third-party badge walls (`shields.io`), `capsule-render`, `readme-typing-svg`, `komarev` counters, or `streak-stats.demolab.com` widgets.",
+      "**Don't** place white or neon-green text directly on `#fd004f` or `#f4f1f8` backgrounds; anchor `#fd004f` with `#0b0914` ink and step Light accents down to accessible ink shades.",
+      "**Don't** rely on multi-column HTML `<table>` grids for layout or raw glyph characters unsupported by `BigShoulders-800.ttf`."
+    ]
+  }
+}
