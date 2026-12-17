@@ -7,6 +7,17 @@
   <a href="https://www.instagram.com/daniel_bello_2/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-instagram-light.svg"><img src="./assets/btn-instagram-dark.svg" height="38" alt="Instagram @daniel_bello_2"></picture></a>
 </h1>
 
+## Backend development & open source
+
+I’m Daniel, a software developer in Villavicencio, Colombia. I build REST APIs with TypeScript, work with Python and PostgreSQL, and write developer tools in Go. I’m looking for backend and full-stack roles in Colombia or remote across Latin America.
+
+| Selected work | What I built |
+| --- | --- |
+| [Gentle AI · PR #5228](https://github.com/Gentleman-Programming/gentle-ai/pull/5228) · merged | Added a verification policy that reports compatibility failures without rolling back valid changes. |
+| [Capri Desktop · PR #583](https://github.com/lachydotmcg/capri-desktop/pull/583) · merged | Aligned Python dependencies and GitHub Actions on Python 3.11 across speech and planning tools. |
+| [bak-cli](https://github.com/danielxxomg/bak-cli) · Go | Built a CLI to back up and restore AI coding tool configurations across machines. |
+| [NebulosaBot](https://github.com/danielxxomg/NebulosaBot) · Rust | Built a multi-server Discord platform that writes locally to Turso and syncs changes to Supabase. |
+
 <h2>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-flagship-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/sec-flagship-light.svg"><img src="./assets/sec-flagship-dark.svg" width="100%" alt="Featured Production Systems"></picture>
 </h2>
