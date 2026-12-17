@@ -14,7 +14,7 @@ I’m Daniel, a software developer in Villavicencio, Colombia. I build REST APIs
 | Selected work | What I built |
 | --- | --- |
 | [Gentle AI · PR #5228](https://github.com/Gentleman-Programming/gentle-ai/pull/5228) · merged | Added a verification policy that reports compatibility failures without rolling back valid changes. |
-| [Capri Desktop · PR #583](https://github.com/lachydotmcg/capri-desktop/pull/583) · merged | Aligned Python dependencies and GitHub Actions on Python 3.11 across speech and planning tools. |
+| [Capri Desktop · 50 merged PRs](https://github.com/lachydotmcg/capri-desktop/pulls?q=is%3Apr+is%3Amerged+author%3Adanielxxomg) · Nov–Dec 2026 | Migrated [speech recognition for 24 languages](https://github.com/lachydotmcg/capri-desktop/pull/150) to Parakeet Ultra, integrated [text-to-speech on Linux and macOS](https://github.com/lachydotmcg/capri-desktop/pull/415), and automated [Linux AppImage releases](https://github.com/lachydotmcg/capri-desktop/pull/82). |
 | [bak-cli](https://github.com/danielxxomg/bak-cli) · Go | Built a CLI to back up and restore AI coding tool configurations across machines. |
 | [NebulosaBot](https://github.com/danielxxomg/NebulosaBot) · Rust | Built a multi-server Discord platform that writes locally to Turso and syncs changes to Supabase. |
 
